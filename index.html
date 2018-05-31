@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expandable Search</title>
+  <style>
+    body { background: #2c3e50; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .search { position: relative; }
+    input { width: 50px; height: 50px; border-radius: 50px; border: none; padding: 0 20px; transition: 0.4s; }
+    input:focus { width: 300px; }
+    button { position: absolute; right: 0; top: 0; width: 50px; height: 50px; background: #3498db; color: white; border: none; border-radius: 50%; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="search">
+    <input type="text" placeholder="Search...">
+    <button>Search</button>
+  </div>
+</body>
+</html>
